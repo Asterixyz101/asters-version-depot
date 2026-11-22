@@ -1,6 +1,14 @@
 {
   "versions": [
     {
+      "package_version": "1.2.1",
+      "download_url": "https://github.com/Asterixyz101/labyrinth-of-refrain-poptracker/archive/refs/tags/v1.2.1.zip",
+      "sha256": "D3E3904AA9F3FA32B7878542944632B1A739E928C94274C7BED16AE23CAB0338",
+      "changelog": [
+        "Added missing Fairy King Logic & Fallrealm Mapping"
+      ]
+    },
+    {
       "package_version": "1.2.0",
       "download_url": "https://github.com/Asterixyz101/labyrinth-of-refrain-poptracker/archive/refs/tags/v1.2.0.zip",
       "sha256": "F71906DC84BB6600FBC35060259D69BF2E5AF081B6BDB80A4A815E52EC4587CA",
