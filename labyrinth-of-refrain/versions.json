@@ -1,6 +1,14 @@
 {
   "versions": [
     {
+      "package_version": "1.2.2",
+      "download_url": "https://github.com/Asterixyz101/labyrinth-of-refrain-poptracker/archive/refs/tags/v1.2.2.zip",
+      "sha256": "23CE1FB038B4D58F0D87EC202750FAA703B68A2F0A83378E89E120D4AAF133D4",
+      "changelog": [
+        "Fixed Fairy King logic"
+      ]
+    },
+    {
       "package_version": "1.2.1",
       "download_url": "https://github.com/Asterixyz101/labyrinth-of-refrain-poptracker/archive/refs/tags/v1.2.1.zip",
       "sha256": "211414EE69D2DF53AF1F05D2E1CD22717F060C8237F24F42687FCF0F83E14990",
