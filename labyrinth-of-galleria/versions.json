@@ -1,6 +1,14 @@
 {
   "versions": [
     {
+      "package_version": "1.1.0",
+      "download_url": "https://github.com/Asterixyz101/labyrinth-of-galleria-poptracker/archive/refs/tags/v1.1.0.zip",
+      "sha256": "02503F0AC361C923DF72F93778B8F00872751F5214C50D4A275B11AACCFD7123",
+      "changelog": [
+        "Minor bug fix + Act 2 Prep"
+      ]
+    },
+    {
       "package_version": "1.0.2",
       "download_url": "https://github.com/Asterixyz101/labyrinth-of-galleria-poptracker/archive/refs/tags/v1.0.2.zip",
       "sha256": "32E9501420CB63E223853E1BB82DA3EF08E90D94730AD46A4AE6CA9D0EA0119A",
