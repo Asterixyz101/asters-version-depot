@@ -1,6 +1,14 @@
 {
   "versions": [
     {
+      "package_version": "1.1.1",
+      "download_url": "https://github.com/Asterixyz101/labyrinth-of-galleria-poptracker/archive/refs/tags/v1.1.1.zip",
+      "sha256": "FF244E8A8B4DF52FEF6B2EFA0AA7115A367438446A80C1E966C28E682FC62A1A",
+      "changelog": [
+        "Many bug fixed + Act 2 chest visibility"
+      ]
+    },
+    {
       "package_version": "1.1.0",
       "download_url": "https://github.com/Asterixyz101/labyrinth-of-galleria-poptracker/archive/refs/tags/v1.1.0.zip",
       "sha256": "02503F0AC361C923DF72F93778B8F00872751F5214C50D4A275B11AACCFD7123",
