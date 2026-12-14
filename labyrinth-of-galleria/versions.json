@@ -2,7 +2,7 @@
   "versions": [
     {
       "package_version": "1.1.2",
-      "download_url": "https://github.com/Asterixyz101/labyrinth-of-galleria-poptracker/archive/refs/tags/v1.1.1.zip",
+      "download_url": "https://github.com/Asterixyz101/labyrinth-of-galleria-poptracker/archive/refs/tags/v1.1.2.zip",
       "sha256": "7830F0BF52183126AACC803D6A23AA7B3D8EA40CD7E5379B3FEB68ECB4F54782",
       "changelog": [
         "Fixed lua function if condition"
