@@ -1,6 +1,14 @@
 {
   "versions": [
     {
+      "package_version": "1.1.3",
+      "download_url": "https://github.com/Asterixyz101/labyrinth-of-galleria-poptracker/archive/refs/tags/v1.1.3.zip",
+      "sha256": "72DC1C2C41027EA5905A10D133F14CF8BA5A70E5F4CE5DB51FB1A4A7CC6F9947",
+      "changelog": [
+        "Fixed Apse 5 Wardrobe logic being in the wrong place"
+      ]
+    },
+    {
       "package_version": "1.1.2",
       "download_url": "https://github.com/Asterixyz101/labyrinth-of-galleria-poptracker/archive/refs/tags/v1.1.2.zip",
       "sha256": "7830F0BF52183126AACC803D6A23AA7B3D8EA40CD7E5379B3FEB68ECB4F54782",
